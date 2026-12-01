@@ -8,7 +8,7 @@ import { MissionMotion } from "@/components/mission-motion";
 import { SiteFooter, SiteNav } from "@/components/site-nav";
 import { ScrollExpansionHero } from "@/components/ui/scroll-expansion-hero";
 import { ScrollMorphHero } from "@/components/ui/scroll-morph-hero";
-import { chiefGuest, event, rounds, timeline } from "@/lib/event";
+import { chiefGuest, event, rounds, sponsors, timeline } from "@/lib/event";
 
 const sectionImages = {
   droneSky: "/images/backdrop-drone-sky.webp",
@@ -377,10 +377,18 @@ export default function HomePage() {
             <div className="sponsor-heading" data-reveal>
               <SectionEyebrow code="06">PARTNERSHIP CHANNEL</SectionEyebrow>
               <h2 id="sponsors-title">Sponsors &amp; partners</h2>
-              <p>Partner channels and technical co-sponsors will appear here after confirmation.</p>
             </div>
-            <div className="sponsor-placeholders" role="group" aria-label="Sponsor placeholders">
-              {["01", "02", "03"].map((slot) => (
+            <div className="sponsor-placeholders" role="group" aria-label="Sponsors">
+              {sponsors.map((sponsor) => (
+                <div key={sponsor.name} className="sponsor-confirmed" data-reveal>
+                  <span>PARTNER / CONFIRMED</span>
+                  <div className="sponsor-logo">
+                    <Image src={sponsor.logo} alt={sponsor.name} width={sponsor.logoWidth} height={sponsor.logoHeight} sizes="(max-width: 700px) 240px, 280px" />
+                  </div>
+                  <strong>{sponsor.name}</strong>
+                </div>
+              ))}
+              {["02", "03"].map((slot) => (
                 <div key={slot} data-reveal>
                   <span>PARTNER / {slot}</span>
                   <strong>To be announced</strong>

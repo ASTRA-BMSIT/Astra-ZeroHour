@@ -36,8 +36,8 @@ export const chiefGuest = {
   name: "Col Thirunavukkarasu",
   designation: "Colonel · Indian Army",
   photo: "/images/chief-guest.webp",
-  photoWidth: 413,
-  photoHeight: 531,
+  photoWidth: 826,
+  photoHeight: 1062,
   photoAlt: "Portrait of Col Thirunavukkarasu, Indian Army",
   summary:
     "Col Thirunavukkarasu has served in the Indian Army for 26 years. He has served in numerous field locations and counter-insurgency areas, and has tenanted important operational and instructional roles.",
@@ -55,6 +55,16 @@ export const chiefGuest = {
     "Awarded a commendation card for achieving operational excellence",
   ],
 } as const;
+
+// Confirmed sponsors (logo + name only; no personal contact details on the public site).
+export const sponsors = [
+  {
+    name: "Zoya Infratech Pvt. Ltd.",
+    logo: "/images/sponsor-zoya-infratech.webp",
+    logoWidth: 878,
+    logoHeight: 388,
+  },
+] as const;
 
 export const sections = [
   { label: "About", href: "/#about" },
